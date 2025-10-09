@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework',
     'mushrooms',
 ]
 
@@ -78,7 +79,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
         'NAME': 'mushrooms-api',       # database name
         'USER': 'lando',   # Postgres user
-        'PASSWORD': 'gea662', # Postgres password
+        'PASSWORD': 'gea662',  # Postgres password
         'HOST': 'localhost',       # or an IP address if remote
         'PORT': '5432',            # default Postgres port
     }
